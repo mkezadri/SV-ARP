@@ -12,7 +12,7 @@ Chart_10,,20261121_173559,1,20261013_100040,False,needs_revision,False,N/A (not 
 Chart_11,,20261121_173559,1,20261013_100040,True,correct,True,Correct (identical),"identical labelled patch (no_judge, session 20261013_100040; kind from full, session 20261010_140443)",True,Correct (identical),True,1,0,15025,0.0053,21.02,1
 Chart_12,,20261121_173559,1,20261013_100040,True,correct,True,Correct (alternative),"identical labelled patch (no_judge, session 20261013_100040; kind from full, session 20261010_140443)",True,Correct (alternative),True,1,0,6325,0.0022,14.7,1
 Chart_13,,20261121_173559,1,20261013_100040,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,2,1,21349,0.0075,35.37,1
-Chart_14,,20261121_173559,1,20261013_100040,True,correct,True,Correct (alternative),"identical labelled patch (binary_only, session 20261120_091831)",True,Correct (alternative),True,1,0,86922,0.0304,25.66,4
+Chart_14,,20261121_173559,1,20261013_100040,True,correct,True,Overfitting,"identical labelled patch (binary_only, session 20261120_091831)",False,Overfitting,False,1,0,86922,0.0304,25.66,4
 Chart_15,,20261121_173559,1,20261013_100040,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,232761,0.0815,74.01,1
 Chart_16,,20261121_173559,1,20261013_100040,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,75203,0.0263,49.75,8
 Chart_17,,20261121_173559,1,20261013_100040,True,correct,True,Correct (identical),"identical labelled patch (no_judge, session 20261013_100040; kind from full, session 20261110_104737)",True,Correct (identical),True,1,0,10377,0.0036,11.03,1
@@ -49,7 +49,7 @@ Closure_21,,20261121_173559,1,20261013_100040,False,needs_revision,False,N/A (no
 Closure_22,,20261121_173559,1,20261013_100040,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,23364,0.0082,488.16,1
 Closure_23,,20261121_173559,1,20261013_100040,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,91173,0.0319,132.77,1
 Closure_24,,20261121_173559,1,20261013_100040,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,51817,0.0181,125.71,1
-Closure_25,,20261121_173559,1,20261013_100040,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,2,1,41996,0.0147,102.14,1
+Closure_25,,20261121_173559,1,20261013_100040,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,2,1,41996,0.0147,102.14,1
 Closure_26,,20261121_173559,1,20261013_100040,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,27058,0.0095,493.18,7
 Closure_27,,20261121_173559,1,20261013_100040,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,42575,0.0149,569.17,3
 Closure_28,,20261121_173559,1,20261013_100040,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,11595,0.0041,143.69,2
@@ -165,9 +165,9 @@ Lang_7,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not pl
 Lang_8,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,74994,0.0262,221.81,2
 Lang_9,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,145661,0.051,256.79,2
 Lang_10,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,65321,0.0229,82.95,2
-Lang_11,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),"identical labelled patch (no_judge, session 20261014_083544; kind from full, session 20261011_005033)",True,Correct (equivalent),True,1,0,4286,0.0015,8.85,1
-Lang_12,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,1,0,4687,0.0016,8.53,2
-Lang_13,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,2,1,15282,0.0053,62.62,1
+Lang_11,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),"identical labelled patch (no_judge, session 20261014_083544; kind from full, session 20261011_005033)",True,Correct (alternative),True,1,0,4286,0.0015,8.85,1
+Lang_12,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,1,0,4687,0.0016,8.53,2
+Lang_13,,20261121_173559,1,20261014_083544,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,2,1,15282,0.0053,62.62,1
 Lang_14,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical),"identical labelled patch (no_judge, session 20261014_083544; kind from full, session 20261011_005033)",True,Correct (identical),True,1,0,76148,0.0267,18.41,1
 Lang_15,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,102158,0.0358,37.78,2
 Lang_16,,20261121_173559,1,20261014_083544,True,correct,True,Overfitting,override (identical patch),False,Overfitting,False,1,0,14121,0.0049,12.5,1
@@ -189,12 +189,12 @@ Lang_33,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical)
 Lang_34,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,204949,0.0717,74.87,27
 Lang_35,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,356220,0.1247,114.69,1
 Lang_36,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,99831,0.0349,57.1,2
-Lang_37,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),"identical labelled patch (no_judge, session 20261014_083544; kind from control pass sample_t010)",True,Correct (equivalent),True,1,0,50311,0.0176,15.46,1
+Lang_37,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),"identical labelled patch (no_judge, session 20261014_083544; kind from control pass sample_t010)",True,Correct (alternative),True,1,0,50311,0.0176,15.46,1
 Lang_38,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,136132,0.0476,74.58,1
 Lang_39,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,66875,0.0234,4798.41,1
 Lang_40,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical),"identical labelled patch (no_judge, session 20261014_083544; kind from full, session 20261011_005033)",True,Correct (identical),True,1,0,64809,0.0227,16.88,1
 Lang_41,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,2,1,51479,0.018,24.16,2
-Lang_42,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,1,0,13259,0.0046,20.31,1
+Lang_42,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,1,0,13259,0.0046,20.31,1
 Lang_43,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,4,3,46291,0.0162,244.52,1
 Lang_44,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,3,2,38435,0.0135,24.47,1
 Lang_45,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical),"identical labelled patch (no_judge, session 20261014_083544; kind from control pass sample_t010)",True,Correct (identical),True,1,0,8123,0.0028,11.04,1
@@ -225,7 +225,7 @@ Math_5,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical),
 Math_6,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,538410,0.1884,284.31,28
 Math_7,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,37921,0.0133,72.67,1
 Math_8,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,22145,0.0078,58.61,1
-Math_9,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),identical labelled patch (control pass sample_t045b),True,Correct (equivalent),True,1,0,6466,0.0023,15.67,1
+Math_9,,20261121_173559,1,20261014_083544,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,1,0,6466,0.0023,15.67,1
 Math_10,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical),labelled after the re-execution,True,Correct (identical),True,3,2,105036,0.0368,111.99,1
 Math_11,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),"identical labelled patch (no_judge, session 20261014_083544; kind from binary_only, session 20261120_091831)",True,Correct (equivalent),True,1,0,3120,0.0011,15.04,1
 Math_12,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),"identical labelled patch (full, session 20261011_005033)",True,Correct (equivalent),True,2,1,8462,0.003,141.84,3
@@ -235,7 +235,7 @@ Math_15,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not p
 Math_16,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,302242,0.1058,382.33,2
 Math_17,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,236668,0.0828,138.05,1
 Math_18,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,110841,0.0388,112.01,1
-Math_19,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,1,0,15436,0.0054,22.37,1
+Math_19,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,1,0,15436,0.0054,22.37,1
 Math_20,,20261121_173559,1,20261014_083544,True,correct,True,Overfitting,identical labelled patch (labelled on a record not in the data; --text-labels),False,Overfitting,False,1,0,14890,0.0052,56.16,1
 Math_21,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,23710,0.0083,142.01,2
 Math_22,,20261121_173559,1,20261014_083544,False,incorrect,False,N/A (not plausible),n/a,False,,False,3,-1,35033,0.0123,53.25,2
@@ -253,7 +253,7 @@ Math_33,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical)
 Math_34,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical),"identical labelled patch (no_judge, session 20261014_083544; kind from full, session 20261011_005033)",True,Correct (identical),True,1,0,2920,0.001,17.37,1
 Math_35,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical),"identical labelled patch (no_judge, session 20261014_083544; kind from full, session 20261011_005033)",True,Correct (identical),True,1,0,3147,0.0011,18.92,4
 Math_36,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,102106,0.0357,76.09,2
-Math_37,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,1,0,15075,0.0053,15.61,4
+Math_37,,20261121_173559,1,20261014_083544,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,1,0,15075,0.0053,15.61,4
 Math_38,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,275820,0.0965,157.76,1
 Math_39,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,29849,0.0104,703.28,1
 Math_40,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,32920,0.0115,72.07,1
@@ -305,7 +305,7 @@ Math_85,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical)
 Math_86,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),"identical labelled patch (no_judge, session 20261014_083544; kind from control pass sample_t085)",True,Correct (alternative),True,2,1,14785,0.0052,48.74,2
 Math_87,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),"identical labelled patch (no_judge, session 20261014_083544; kind from full, session 20261011_005033)",True,Correct (equivalent),True,3,2,28799,0.0101,73.56,1
 Math_88,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,3,2,41289,0.0145,76.36,1
-Math_89,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,2,1,14673,0.0051,47.77,1
+Math_89,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,2,1,14673,0.0051,47.77,1
 Math_90,,20261121_173559,1,20261014_083544,True,correct,True,Overfitting,override (identical patch),False,Overfitting,False,1,0,5032,0.0018,23.92,1
 Math_91,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),"identical labelled patch (no_judge, session 20261014_083544; kind from full, session 20261011_005033)",True,Correct (equivalent),True,1,0,6116,0.0021,26.04,1
 Math_92,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,103209,0.0361,73.21,1
@@ -319,12 +319,12 @@ Math_99,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not p
 Math_100,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,23892,0.0084,119.74,1
 Math_101,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),"identical labelled patch (binary_only, session 20261018_045332; kind from control pass sample_t010)",True,Correct (equivalent),True,2,1,23878,0.0084,56.87,2
 Math_102,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,39118,0.0137,96.54,6
-Math_103,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),"identical labelled patch (no_judge, session 20261014_083544; kind from full, session 20261011_005033)",True,Correct (equivalent),True,1,0,2586,0.0009,26.39,1
+Math_103,,20261121_173559,1,20261014_083544,True,correct,True,Overfitting,override (identical patch),False,Overfitting,False,1,0,2586,0.0009,26.39,1
 Math_104,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,33559,0.0117,113.5,1
 Math_105,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),identical labelled patch (control pass sample_t045b),True,Correct (equivalent),True,1,0,5856,0.002,25.51,1
 Math_106,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),"identical labelled patch (full, session 20261011_005033)",True,Correct (equivalent),True,1,0,2903,0.001,25.92,1
-Mockito_1,,20261123_173421,1,,True,correct,True,Correct (alternative),"identical labelled patch (full, session 20261123_064025)",True,Correct (alternative),True,1,0,4634,0.0016,186.42,26
-Mockito_2,,20261123_173421,1,,True,correct,True,Correct (equivalent),"identical labelled patch (full, session 20261123_064025)",True,Correct (equivalent),True,1,0,1590,0.0006,120.78,3
+Mockito_1,,20261123_173421,1,,True,correct,True,Overfitting,"identical labelled patch (full, session 20261123_064025)",False,Overfitting,False,1,0,4634,0.0016,186.42,26
+Mockito_2,,20261123_173421,1,,True,correct,True,Correct (alternative),"identical labelled patch (full, session 20261123_064025)",True,Correct (alternative),True,1,0,1590,0.0006,120.78,3
 Mockito_3,,20261123_173421,1,,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,2,1,12834,0.0045,198.61,9
 Mockito_4,,20261123_173421,1,,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,68936,0.0241,684.69,4
 Mockito_5,,20261123_173421,1,,True,correct,True,Correct (identical),"identical labelled patch (full, session 20261123_064025)",True,Correct (identical),True,1,0,2127,0.0007,122.93,1
@@ -333,7 +333,7 @@ Mockito_7,,20261123_173421,1,,False,needs_revision,False,N/A (not plausible),n/a
 Mockito_8,,20261123_173421,1,,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,45838,0.016,488.96,1
 Mockito_9,,20261123_173421,1,,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,2,1,8596,0.003,182.47,3
 Mockito_10,,20261123_173421,1,,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,17022,0.006,660.34,1
-Mockito_11,,20261123_173421,1,,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,1,0,1483,0.0005,166.37,2
+Mockito_11,,20261123_173421,1,,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,1,0,1483,0.0005,166.37,2
 Mockito_12,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical),"identical labelled patch (no_judge, session 20261014_083544; kind from control pass sample_t010)",True,Correct (identical),True,1,0,2308,0.0008,74.34,10
 Mockito_13,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,24506,0.0086,49.0,1
 Mockito_14,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,62085,0.0217,201.06,1
@@ -353,12 +353,12 @@ Mockito_27,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equival
 Mockito_28,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,13317,0.0047,444.35,1
 Mockito_29,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical),"identical labelled patch (no_judge, session 20261014_083544; kind from full, session 20261011_005033)",True,Correct (identical),True,2,1,2921,0.001,209.8,1
 Mockito_30,,20261121_173559,1,20261014_083544,False,incorrect,False,N/A (not plausible),n/a,False,,False,3,-1,49778,0.0174,51.93,1
-Mockito_31,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),identical labelled patch (control pass sample_t045a),True,Correct (equivalent),True,1,0,1550,0.0005,193.65,1
+Mockito_31,,20261121_173559,1,20261014_083544,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,1,0,1550,0.0005,193.65,1
 Mockito_32,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,2,1,7204,0.0025,227.72,1
 Mockito_33,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,2,1,6181,0.0022,388.69,2
 Mockito_34,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,1,0,2119,0.0007,160.68,2
 Mockito_35,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,49967,0.0175,632.8,4
-Mockito_36,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,2,1,10773,0.0038,200.4,2
+Mockito_36,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,2,1,10773,0.0038,200.4,2
 Mockito_37,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,2,1,7671,0.0027,195.1,2
 Mockito_38,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),"identical labelled patch (binary_only, session 20261018_045332; kind from full, session 20261012_084950)",True,Correct (alternative),True,1,0,1371,0.0005,128.05,2
 Time_1,,20261121_173559,1,20261014_083544,False,incorrect,False,N/A (not plausible),n/a,False,,False,3,-1,68433,0.024,302.15,1
@@ -377,8 +377,8 @@ Time_13,,20261121_173559,1,20261014_083544,True,correct,True,Overfitting,"identi
 Time_14,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,2,1,18284,0.0064,123.12,8
 Time_15,,20261121_173559,1,20261014_083544,True,correct,True,Correct (identical),"identical labelled patch (no_judge, session 20261014_083544; kind from full, session 20261012_084950)",True,Correct (identical),True,2,1,11498,0.004,219.44,1
 Time_16,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),"identical labelled patch (full, session 20261012_084950)",True,Correct (equivalent),True,1,0,11788,0.0041,104.37,7
-Time_17,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,4,3,93840,0.0328,342.65,1
-Time_18,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),identical labelled patch (control pass sample_t010),True,Correct (alternative),True,1,0,11889,0.0042,73.3,1
+Time_17,,20261121_173559,1,20261014_083544,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,4,3,93840,0.0328,342.65,1
+Time_18,,20261121_173559,1,20261014_083544,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,1,0,11889,0.0042,73.3,1
 Time_19,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,113768,0.0398,330.57,1
 Time_20,,20261121_173559,1,20261014_083544,True,correct,True,Correct (equivalent),"identical labelled patch (binary_only, session 20261018_045332; kind from control pass sample_t010)",True,Correct (equivalent),True,1,0,25420,0.0089,66.65,1
 Time_22,,20261121_173559,1,20261014_083544,False,needs_revision,False,N/A (not plausible),n/a,False,,False,4,-1,50725,0.0178,232.89,2

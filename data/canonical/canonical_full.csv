@@ -10,11 +10,11 @@ Chart_8,,20261010_140443,1,20261010_140443,True,correct,True,Correct (identical)
 Chart_9,,20261010_140443,1,20261010_140443,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,3,2,123443,0.0432,59.52,1
 Chart_10,,20261010_140443,1,20261010_140443,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,4,3,28866,0.0101,32.96,1
 Chart_11,,20261010_140443,1,20261010_140443,True,correct,True,Correct (identical),verification,True,Correct (identical),True,1,0,19717,0.0069,30.65,1
-Chart_12,,20261010_140443,1,20261010_140443,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,1,0,17770,0.0062,23.13,1
+Chart_12,,20261010_140443,1,20261010_140443,True,correct,True,Correct (alternative),override,True,Correct (alternative),True,1,0,17770,0.0062,23.13,1
 Chart_13,,20261010_140443,1,20261010_140443,True,correct,True,Overfitting,verification,False,Overfitting,False,4,3,121850,0.0426,100.03,1
 Chart_14,,20261110_104737,1,,False,incorrect,False,N/A (not plausible),n/a,False,,False,4,-1,881317,0.3085,830.17,4
 Chart_15,,20261110_104737,1,,False,incorrect,False,N/A (not plausible),n/a,False,,False,4,-1,527867,0.1848,288.35,1
-Chart_16,,20261110_104737,1,,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,2,1,56578,0.0198,31.28,8
+Chart_16,,20261110_104737,1,,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,2,1,56578,0.0198,31.28,8
 Chart_17,,20261110_104737,1,20261010_143326,True,correct,True,Correct (identical),verification (identical patch),True,Correct (identical),True,1,0,29603,0.0104,38.18,1
 Chart_18,,20261110_104737,1,20261010_143326,False,needs_revision,False,N/A (not plausible),verification (identical patch),False,,False,4,-1,130712,0.0457,173.52,4
 Chart_19,,20261110_104737,1,20261010_143326,True,correct,True,Correct (identical),verification (identical patch),True,Correct (identical),True,1,0,104377,0.0365,23.69,2
@@ -114,7 +114,7 @@ Closure_87,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (no
 Closure_88,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,69365,0.0243,104.22,7
 Closure_89,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,295312,0.1034,139.8,8
 Closure_90,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,217404,0.0761,72.21,2
-Closure_91,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,3,2,29483,0.0103,45.42,1
+Closure_91,,20261011_005033,1,20261011_005033,True,correct,True,Overfitting,override,False,Overfitting,False,3,2,29483,0.0103,45.42,1
 Closure_92,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,1,0,27359,0.0096,30.38,1
 Closure_94,,20261011_005033,1,20261011_005033,True,correct,True,Overfitting,verification,False,Overfitting,False,1,0,61290,0.0215,211.34,3
 Closure_95,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,45497,0.0159,55.11,2
@@ -165,7 +165,7 @@ Lang_7,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not pl
 Lang_8,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,183554,0.0642,423.63,2
 Lang_9,,20261011_005033,1,20261011_005033,False,incorrect,False,N/A (not plausible),verification,False,,False,4,-1,128409,0.0449,348.62,2
 Lang_10,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,129908,0.0455,442.72,2
-Lang_11,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,11546,0.004,15.18,1
+Lang_11,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),override,True,Correct (alternative),True,1,0,11546,0.004,15.18,1
 Lang_12,,20261011_005033,1,20261011_005033,True,correct,True,Overfitting,verification,False,Overfitting,False,1,0,11682,0.0041,15.1,2
 Lang_13,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,47774,0.0167,361.47,1
 Lang_14,,20261011_005033,1,20261011_005033,True,correct,True,Correct (identical),verification,True,Correct (identical),True,1,0,227244,0.0795,34.08,1
@@ -189,12 +189,12 @@ Lang_33,,20261011_005033,1,20261011_005033,True,correct,True,Correct (identical)
 Lang_34,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,427725,0.1497,124.64,27
 Lang_35,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,765236,0.2678,206.72,1
 Lang_36,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,2,1,109888,0.0385,35.49,2
-Lang_37,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,149641,0.0524,23.04,1
+Lang_37,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),override,True,Correct (alternative),True,1,0,149641,0.0524,23.04,1
 Lang_38,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,227166,0.0795,77.11,1
 Lang_39,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,331137,0.1159,75.29,1
 Lang_40,,20261011_005033,1,20261011_005033,True,correct,True,Correct (identical),verification,True,Correct (identical),True,1,0,193707,0.0678,28.94,1
 Lang_41,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,1,0,33783,0.0118,19.96,2
-Lang_42,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,3,2,194668,0.0681,101.5,1
+Lang_42,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),override,True,Correct (alternative),True,3,2,194668,0.0681,101.5,1
 Lang_43,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,3,2,55681,0.0195,310.04,1
 Lang_44,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,4,3,161856,0.0566,69.25,1
 Lang_45,,20261011_005033,1,20261011_005033,True,correct,True,Correct (identical),verification,True,Correct (identical),True,1,0,21967,0.0077,19.42,1
@@ -215,7 +215,7 @@ Lang_60,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent
 Lang_61,,20261011_005033,1,20261011_005033,True,correct,True,Correct (identical),verification,True,Correct (identical),True,1,0,62845,0.022,19.54,2
 Lang_62,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,2,1,89539,0.0313,73.68,1
 Lang_63,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,119241,0.0417,99.18,1
-Lang_64,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,8316,0.0029,17.34,1
+Lang_64,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),override,True,Correct (alternative),True,1,0,8316,0.0029,17.34,1
 Lang_65,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,179060,0.0627,77.69,1
 Math_1,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,283959,0.0994,189.09,2
 Math_2,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,1,0,10541,0.0037,28.29,1
@@ -235,7 +235,7 @@ Math_15,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not p
 Math_16,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,647682,0.2267,758.79,2
 Math_17,,20261011_005033,1,20261011_005033,False,incorrect,False,N/A (not plausible),verification,False,,False,4,-1,378812,0.1326,252.7,1
 Math_18,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,231909,0.0812,181.96,1
-Math_19,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,44375,0.0155,59.62,1
+Math_19,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),override,True,Correct (alternative),True,1,0,44375,0.0155,59.62,1
 Math_20,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,224898,0.0787,215.02,1
 Math_21,,20261011_005033,1,20261011_005033,False,incorrect,False,N/A (not plausible),verification,False,,False,4,-1,41551,0.0145,100.3,2
 Math_22,,20261011_005033,1,20261011_005033,False,incorrect,False,N/A (not plausible),verification,False,,False,4,-1,122141,0.0427,121.95,2
@@ -319,12 +319,12 @@ Math_99,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not p
 Math_100,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,53297,0.0187,158.21,1
 Math_101,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,1,0,16776,0.0059,37.04,2
 Math_102,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,14532,0.0051,45.84,6
-Math_103,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,6712,0.0023,28.9,1
+Math_103,,20261011_005033,1,20261011_005033,True,correct,True,Overfitting,override,False,Overfitting,False,1,0,6712,0.0023,28.9,1
 Math_104,,20261011_005033,1,20261011_005033,True,correct,True,Overfitting,verification,False,Overfitting,False,2,1,25101,0.0088,63.12,1
 Math_105,,20261011_005033,1,20261011_005033,True,correct,True,Correct (identical),verification,True,Correct (identical),True,1,0,16604,0.0058,28.03,1
 Math_106,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,7430,0.0026,27.6,1
-Mockito_1,,20261123_064025,1,20261123_064025,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,1,0,13321,0.0047,292.95,26
-Mockito_2,,20261123_064025,1,20261123_064025,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,1,0,2591,0.0009,154.13,3
+Mockito_1,,20261123_064025,1,20261123_064025,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,1,0,13321,0.0047,292.95,26
+Mockito_2,,20261123_064025,1,20261123_064025,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,1,0,2591,0.0009,154.13,3
 Mockito_3,,20261123_064025,1,20261123_064025,False,needs_revision,False,,,False,,False,4,-1,42436,0.0149,2281.09,9
 Mockito_4,,20261123_064025,1,20261123_064025,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,4,3,208987,0.0731,1987.31,4
 Mockito_5,,20261123_064025,1,20261123_064025,True,correct,True,Correct (identical),labelled after the re-execution,True,Correct (equivalent),True,2,0,9016,0.0032,838.86,1
@@ -333,7 +333,7 @@ Mockito_7,,20261123_064025,1,20261123_064025,False,needs_revision,False,,,False,
 Mockito_8,,20261123_100046,1,20261123_100046,False,needs_revision,False,,,False,,False,4,-1,124354,0.0435,866.25,1
 Mockito_9,,20261123_100046,1,20261123_100046,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,2,1,9310,0.0033,803.59,3
 Mockito_10,,20261123_100046,1,20261123_100046,False,incorrect,False,,,False,,False,4,-1,47169,0.0165,1860.71,1
-Mockito_11,,20261123_100046,1,20261123_100046,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,1,0,2927,0.001,307.36,2
+Mockito_11,,20261123_100046,1,20261123_100046,True,correct,True,Overfitting,labelled after the re-execution,False,Overfitting,False,1,0,2927,0.001,307.36,2
 Mockito_12,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,3604,0.0013,49.43,10
 Mockito_13,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,2,1,18401,0.0064,120.58,1
 Mockito_14,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,99042,0.0347,707.78,1
@@ -343,7 +343,7 @@ Mockito_17,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alterna
 Mockito_18,,20261123_100046,1,20261123_100046,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,1,0,5107,0.0018,370.8,1
 Mockito_19,,20261123_100046,1,20261123_100046,False,needs_revision,False,,,False,,False,4,-1,135310,0.0474,1600.32,1
 Mockito_20,,20261123_100046,1,20261123_100046,False,incorrect,False,,,False,,False,4,-1,67681,0.0237,1139.24,8
-Mockito_21,,20261123_100046,1,20261123_100046,True,correct,True,Correct (equivalent),labelled after the re-execution,True,Correct (equivalent),True,2,1,9107,0.0032,558.76,1
+Mockito_21,,20261123_100046,1,20261123_100046,True,correct,True,Correct (alternative),labelled after the re-execution,True,Correct (alternative),True,2,1,9107,0.0032,558.76,1
 Mockito_22,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,2845,0.001,104.99,1
 Mockito_23,,20261011_005033,1,20261011_005033,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,40238,0.0141,584.28,1
 Mockito_24,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,2,1,18086,0.0063,174.27,2
@@ -358,14 +358,14 @@ Mockito_32,,20261011_005033,1,20261011_005033,False,incorrect,False,N/A (not pla
 Mockito_33,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,3,2,25348,0.0089,277.78,2
 Mockito_34,,20261011_005033,1,20261011_005033,True,correct,True,Correct (identical),verification,True,Correct (identical),True,1,0,4355,0.0015,96.81,2
 Mockito_35,,20261011_005033,1,20261011_005033,True,correct,True,Overfitting,verification,False,Overfitting,False,1,0,31318,0.011,115.33,4
-Mockito_36,,20261011_005033,1,20261011_005033,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,2,1,21211,0.0074,150.1,2
+Mockito_36,,20261011_005033,1,20261011_005033,True,correct,True,Correct (alternative),override,True,Correct (alternative),True,2,1,21211,0.0074,150.1,2
 Mockito_37,,20261012_084950,1,20261012_084950,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,3447,0.0012,49.3,2
 Mockito_38,,20261012_084950,1,20261012_084950,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,1,0,2790,0.001,43.08,2
-Time_1,,20261012_084950,1,20261012_084950,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,2,1,59635,0.0209,79.07,1
+Time_1,,20261012_084950,1,20261012_084950,True,correct,True,Overfitting,override,False,Overfitting,False,2,1,59635,0.0209,79.07,1
 Time_2,,20261012_084950,1,20261012_084950,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,127694,0.0447,144.95,1
 Time_3,,20261012_084950,1,20261012_084950,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,43886,0.0154,29.28,5
 Time_4,,20261012_084950,1,20261012_084950,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,1,0,33331,0.0117,33.32,1
-Time_5,,20261012_084950,1,20261012_084950,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,2,1,134396,0.047,72.07,3
+Time_5,,20261012_084950,1,20261012_084950,True,correct,True,Overfitting,override,False,Overfitting,False,2,1,134396,0.047,72.07,3
 Time_6,,20261012_084950,1,20261012_084950,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,189408,0.0663,133.41,5
 Time_7,,20261012_084950,1,20261012_084950,False,incorrect,False,N/A (not plausible),verification,False,,False,4,-1,162144,0.0568,113.18,2
 Time_8,,20261012_084950,1,20261012_084950,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,213337,0.0747,191.34,1
@@ -377,7 +377,7 @@ Time_13,,20261012_084950,1,20261012_084950,True,correct,True,Overfitting,verific
 Time_14,,20261012_084950,1,20261012_084950,False,needs_revision,False,N/A (not plausible),verification,False,,False,4,-1,76163,0.0267,136.63,8
 Time_15,,20261012_084950,1,20261012_084950,True,correct,True,Correct (identical),verification,True,Correct (identical),True,1,0,10600,0.0037,39.3,1
 Time_16,,20261012_084950,1,20261012_084950,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,31635,0.0111,33.18,7
-Time_17,,20261012_084950,1,20261012_084950,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,1,0,39497,0.0138,33.14,1
+Time_17,,20261012_084950,1,20261012_084950,True,correct,True,Overfitting,override,False,Overfitting,False,1,0,39497,0.0138,33.14,1
 Time_18,,20261012_084950,1,20261012_084950,True,correct,True,Correct (alternative),verification,True,Correct (alternative),True,1,0,34156,0.012,29.23,1
 Time_19,,20261012_084950,1,20261012_084950,True,correct,True,Correct (identical),verification,True,Correct (identical),True,1,0,39089,0.0137,37.72,1
 Time_20,,20261012_084950,1,20261012_084950,True,correct,True,Correct (equivalent),verification,True,Correct (equivalent),True,1,0,75507,0.0264,28.14,1

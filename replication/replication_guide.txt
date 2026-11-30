@@ -183,8 +183,8 @@ for the comparison of section 4f), and `--without-bugs` the 15
 Gradle-built Mockito bugs, for the sensitivity analysis of section 14c.
 
 With the published result files the output reports
-202 plausible and 173 verified-correct fixes for the Full configuration,
-182/151 and 192/167 for the two reduced configurations, and 186/159
+202 plausible and 165 verified-correct fixes for the Full configuration,
+182/145 and 192/157 for the two reduced configurations, and 186/153
 for the resampling control. The per-bug tables written to `figures_out/` match
 `data/canonical/`. With your own result files the correctness labels
 apply only to patches whose text is identical to a labelled one; new patches

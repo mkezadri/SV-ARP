@@ -1,8 +1,5 @@
 # SV-ARP: Self-Verifying Agentic Repair Pipeline
 
-> **Paper**: *SV-ARP: A Self-Verifying Agentic Framework for Intelligent
-> Automated Program Repair through Collaborative LLM-Based Code Review*
-
 SV-ARP is a two-agent framework for automated program repair. A **Repair
 Agent** proposes localized `SEARCH/REPLACE` edits; a **Judge Agent** reviews
 every candidate against the diff and the test result and returns a verdict and
@@ -22,38 +19,35 @@ configuration, `gemini-3.5-flash-lite`, at most four tested candidates per bug.
 
 | Configuration | Plausible | Verified correct | Precision | McNemar p vs Full (Holm) |
 |---|---|---|---|---|
-| Full | 202 | 173 | 85.6% | |
-| Binary-Only (test output replaced by FAIL) | 182 | 151 | 83.0% | 0.003 (0.005) |
-| No-Judge | 192 | 167 | 87.0% | 0.54 (0.54) |
-| Resample-4 (four independent single attempts) | 186 | 159 | 85.5% | 0.11 |
+| Full | 202 | 165 | 81.7% | |
+| Binary-Only (test output replaced by FAIL) | 182 | 145 | 79.7% | 0.005 (0.009) |
+| No-Judge | 192 | 157 | 81.8% | 0.37 (0.37) |
+| Resample-4 (four independent single attempts) | 186 | 153 | 82.3% | 0.16 |
 
 Per project, Full configuration (correct / plausible):
 
 | Chart | Closure | Lang | Math | Mockito | Time | Total |
 |---|---|---|---|---|---|---|
-| 18/19 | 39/46 | 32/37 | 52/63 | 21/24 | 11/13 | **173/202** |
+| 17/19 | 38/46 | 32/37 | 51/63 | 19/24 | 8/13 | **165/202** |
 
 What the measurements say:
 
 - 73% of plausible patches are found at the first attempt.
 - One difference survives correction for multiple comparisons: when the Repair
   Agent receives the Judge's review but not the test output (Binary-Only), the
-  loop loses 22 correct fixes. The 22 include a surplus of 12 alternative fixes
-  (38 against 26): counting only patches identical or equivalent to the
-  developer fix (135 against 125), the difference is not significant, while
-  the plausible count, which involves no label, shows it as well (202 against
-  182).
-- Removing the Judge costs 6 correct fixes (95% confidence interval -10 to
-  +22), a difference the experiment does not establish (the identical first
-  attempts of the three configurations differ by up to 11), at 53% of the cost.
+  loop loses 20 correct fixes. The plausible count, which involves no label,
+  shows it as well (202 against 182).
+- Removing the Judge costs 8 correct fixes (95% confidence interval -7 to
+  +23), a difference the experiment does not establish (the identical first
+  attempts of the three configurations differ by up to 15), at 53% of the cost.
   Its acceptance gate is nominal: it declined one test-passing candidate in
   202.
-- Four independent single attempts come within 8 correct fixes of the loop
-  without the Judge and within 14 of the full system, with half the tokens of
+- Four independent single attempts come within 4 correct fixes of the loop
+  without the Judge and within 12 of the full system, with half the tokens of
   the latter; neither difference is significant. At two, three and four
   candidates the loop without the Judge is ahead of the same number of
-  independent attempts (150, 160 and 167 correct fixes against 141, 148 and
-  159) at nearly the same cost.
+  independent attempts (140, 150 and 157 correct fixes against 135, 142 and
+  153) at nearly the same cost.
 - `gemini-3.5-flash-lite` ignores the temperature, top-p and top-k of a
   request (provider documentation), and the records agree: two runs give the
   same first candidate for about 40% of the bugs whatever temperatures they
@@ -62,14 +56,14 @@ What the measurements say:
   thinking level, minimal.
 - Without the developer fix, on the 202 plausible patches of the Full
   configuration, agreement with the labels beyond chance is not established
-  for Gemini 3.5 Flash Lite reviewing offline (kappa 0.15); Claude Sonnet 5.5
-  catches 15 of 29 overfitting patches while vetoing 8 of 173 correct ones
-  (kappa 0.52).
+  for Gemini 3.5 Flash Lite reviewing offline (kappa 0.11); Claude Sonnet 5.5
+  catches 17 of 37 overfitting patches while vetoing 6 of 165 correct ones
+  (kappa 0.50).
 
 Cost, from the logged token counts at the provider's list prices ($0.30 per
 million input tokens, $2.50 per million output tokens): $16.08 for the Full
-configuration (46.4M tokens, $0.041 per bug, $0.092 per correct fix), $8.51
-without the Judge ($0.051 per correct fix), $9.21 for the four resampling
+configuration (46.4M tokens, $0.041 per bug, $0.097 per correct fix), $8.51
+without the Judge ($0.054 per correct fix), $9.21 for the four resampling
 passes, or $6.88 when each bug stops at its first test-passing patch.
 
 ---
