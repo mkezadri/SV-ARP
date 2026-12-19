@@ -55,10 +55,12 @@ What the measurements say:
   control passes are requests that had no effect. The model ran at its default
   thinking level, minimal.
 - Without the developer fix, on the 202 plausible patches of the Full
-  configuration, agreement with the labels beyond chance is not established
-  for Gemini 3.5 Flash Lite reviewing offline (kappa 0.11); Claude Sonnet 5.5
-  catches 17 of 37 overfitting patches while vetoing 6 of 165 correct ones
-  (kappa 0.50).
+  configuration, three models reviewing offline catch 4 (Gemini 3.5 Flash
+  Lite), 17 (Claude Sonnet 5.5) and 34 (GPT-6.1 Terra) of the 37 overfitting
+  patches while vetoing 5, 6 and 51 of the 165 correct ones (kappa against
+  the labels 0.11, 0.50 and 0.41). A second run of GPT-6.1 Terra
+  (`judge_swap_gpt_6_1_terra_run2_semantic.csv`) gives the same verdict on
+  196 of the 202 patches.
 
 Cost, from the logged token counts at the provider's list prices ($0.30 per
 million input tokens, $2.50 per million output tokens): $16.08 for the Full
@@ -200,6 +202,8 @@ python analysis/make_figures.py --raw data --rule first \
     --overrides data/overrides_all.csv \
     --judge-swap data/offline_review/judge_swap_gemini_3_5_flash_lite_semantic.csv \
     --judge-swap data/offline_review/judge_swap_claude_sonnet_5_5_semantic.csv \
+    --judge-swap data/offline_review/judge_swap_gpt_6_1_terra_semantic.csv \
+    --judge-swap data/offline_review/judge_swap_gpt_6_1_terra_run2_semantic.csv \
     --false-negatives data/harness_false_negatives.csv \
     --judged-texts data/judged_texts.csv \
     --text-labels data/text_labels.csv \
