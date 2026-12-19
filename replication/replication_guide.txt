@@ -155,6 +155,8 @@ python analysis/make_figures.py --raw data --rule first \
     --overrides data/overrides_all.csv \
     --judge-swap data/offline_review/judge_swap_gemini_3_5_flash_lite_semantic.csv \
     --judge-swap data/offline_review/judge_swap_claude_sonnet_5_5_semantic.csv \
+    --judge-swap data/offline_review/judge_swap_gpt_6_1_terra_semantic.csv \
+    --judge-swap data/offline_review/judge_swap_gpt_6_1_terra_run2_semantic.csv \
     --false-negatives data/harness_false_negatives.csv \
     --judged-texts data/judged_texts.csv \
     --text-labels data/text_labels.csv \
