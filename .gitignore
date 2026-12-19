@@ -1,0 +1,37 @@
+# Secrets: never commit API keys
+.env
+.env.*
+!.env.example
+*.key
+apr-env.sh
+*_keys*
+
+# Run artefacts (written at the top level by run_all.sh; data/results/ is tracked)
+/results*/
+/patches*/
+*.log
+nohup.out
+STOP
+.gaveup.txt
+.supervisor.lock/
+.svarp_supervisor_*.lock/
+/tmp/
+
+# Unpacked raw results (the zipped originals in data/results/ are tracked)
+data/results_arm_*/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Unpacked copies used by the analysis script, and its output tables
+data/verification_*.csv
+data/mockito_gradle_15.txt
+figures_out/
