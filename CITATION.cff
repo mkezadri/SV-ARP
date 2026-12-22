@@ -15,7 +15,7 @@ authors:
     affiliation: "Computer Science and Information Department, Applied College, Taibah University, Madinah, Saudi Arabia"
 license: MIT
 version: "1.0.0"
-date-released: "2026-12-24"
+date-released: "2026-12-22"
 repository-code: "https://github.com/mkezadri/SV-ARP"
 keywords:
   - automated program repair
