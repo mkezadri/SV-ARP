@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it as below."
+type: software
+title: "SV-ARP: Self-Verifying Agentic Repair Pipeline (code, result files and correctness labels)"
+abstract: >-
+  Two-agent framework for automated program repair (a Repair Agent and a
+  Judge Agent), with the Defects4J benchmark runner, the supervisor script,
+  the raw result files of three configurations and four resampling passes
+  on the 388 active Defects4J v1.2 bugs, the correctness labels of every
+  plausible patch, and the script that regenerates the tables and
+  statistics of the accompanying article.
+authors:
+  - family-names: "Kezadri Hamiaz"
+    given-names: "Mounira"
+    affiliation: "Computer Science and Information Department, Applied College, Taibah University, Madinah, Saudi Arabia"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-24"
+repository-code: "https://github.com/mkezadri/SV-ARP"
+keywords:
+  - automated program repair
+  - large language models
+  - agentic systems
+  - LLM-based code review
+  - patch correctness
+  - evaluation methodology
+  - Defects4J
