@@ -215,9 +215,24 @@ python analysis/make_figures.py --raw data --rule first \
     > report.md
 ```
 
+
 ---
 
+## Citation
+
+Citation metadata is in `CITATION.cff` (on GitHub: "Cite this repository").
+
+---
 
 ## License
 
-MIT. See `LICENSE`.
+The SV-ARP code, scripts, labels and documentation are released under the MIT
+License. See `LICENSE`.
+
+The raw result files in `data/results/` reproduce source files of the
+Defects4J subject programs, with the candidate patches applied to them. These
+files remain under the licenses stated in their own headers: JFreeChart (GNU
+Lesser General Public License), Closure Compiler (Apache License 2.0, with
+Rhino files under the Mozilla Public License), Apache Commons Lang and Apache
+Commons Math (Apache License 2.0), Mockito (MIT License) and Joda-Time (Apache
+License 2.0). The MIT License of this repository does not apply to them.
